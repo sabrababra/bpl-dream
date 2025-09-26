@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "Name": "Virat Kohli",
+    "country": "India",
+    "role": "Batter",
+    "Rating": 95,
+    "style": "Right-hand",
+    "Price": "$2,500,000",
+    "image": "https://randomuser.me/api/portraits/men/1.jpg"
+  },
+  {
+    "id": 2,
+    "Name": "Ben Stokes",
+    "country": "England",
+    "role": "All-rounder",
+    "Rating": 92,
+    "style": "Left-hand",
+    "Price": "$2,000,000",
+    "image": "https://randomuser.me/api/portraits/men/2.jpg"
+  },
+  {
+    "id": 3,
+    "Name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "Bowler",
+    "Rating": 90,
+    "style": "Right-hand",
+    "Price": "$1,800,000",
+    "image": "https://randomuser.me/api/portraits/men/3.jpg"
+  },
+  {
+    "id": 4,
+    "Name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batter",
+    "Rating": 91,
+    "style": "Right-hand",
+    "Price": "$2,100,000",
+    "image": "https://randomuser.me/api/portraits/men/4.jpg"
+  },
+  {
+    "id": 5,
+    "Name": "Rashid Khan",
+    "country": "Afghanistan",
+    "role": "All-rounder",
+    "Rating": 89,
+    "style": "Right-hand",
+    "Price": "$1,700,000",
+    "image": "https://randomuser.me/api/portraits/men/5.jpg"
+  },
+  {
+    "id": 6,
+    "Name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "Rating": 88,
+    "style": "Left-hand",
+    "Price": "$1,600,000",
+    "image": "https://randomuser.me/api/portraits/men/6.jpg"
+  },
+  {
+    "id": 7,
+    "Name": "Pat Cummins",
+    "country": "Australia",
+    "role": "Bowler",
+    "Rating": 90,
+    "style": "Right-hand",
+    "Price": "$2,000,000",
+    "image": "https://randomuser.me/api/portraits/men/7.jpg"
+  },
+  {
+    "id": 8,
+    "Name": "David Warner",
+    "country": "Australia",
+    "role": "Batter",
+    "Rating": 89,
+    "style": "Left-hand",
+    "Price": "$1,900,000",
+    "image": "https://randomuser.me/api/portraits/men/8.jpg"
+  },
+  {
+    "id": 9,
+    "Name": "MS Dhoni",
+    "country": "India",
+    "role": "Batter",
+    "Rating": 93,
+    "style": "Right-hand",
+    "Price": "$2,200,000",
+    "image": "https://randomuser.me/api/portraits/men/9.jpg"
+  },
+  {
+    "id": 10,
+    "Name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Bowler",
+    "Rating": 88,
+    "style": "Left-hand",
+    "Price": "$1,850,000",
+    "image": "https://randomuser.me/api/portraits/men/10.jpg"
+  }
+]
